@@ -225,6 +225,8 @@ footer id {
     margin: 12px;
     font-size: 12px;
 }
+/*This works by having a "class in a class" so when modal activates, it sets the position and background
+and in turn it activates modal_content*/
 .modal {
     visibility: hidden;
     opacity: 0;
@@ -243,6 +245,27 @@ footer id {
 .modal:target {
     visibility: visible;
     opacity: 1;
+}
+.modal_content {
+    background-color: rgb(237, 237, 237);
+    max-width: 400px;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
+}
+.modal_content a {
+    background-color: #202020;
+    color: #74ffc3;
+    padding: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
 }
 
 /* Here "about me" starts*/
