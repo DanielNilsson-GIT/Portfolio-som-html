@@ -96,11 +96,6 @@ article {
 }
 #contactbutton:hover {
     color: yellowgreen;
-    -webkit-transition: 1s;
-    -moz-transition: 1s;
-    -ms-transition: 1s;
-    -o-transition: 1s;
-    -webkit-animation: alternate;
 }
 
 .navbar #logo {
@@ -230,7 +225,27 @@ footer id {
     margin: 12px;
     font-size: 12px;
 }
+.modal {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.858);
+    transition: all 0.4s;
+}
+/* acivivate modal*/
+.modal:target {
+    visibility: visible;
+    opacity: 1;
+}
 
+/* Here "about me" starts*/
 .aboutme {
     margin: auto;
     padding-top: 152px;
