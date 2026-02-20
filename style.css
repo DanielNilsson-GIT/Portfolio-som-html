@@ -269,7 +269,7 @@ and in turn it activates modal_content*/
 }
 
 /* Here "about me" starts*/
-.aboutme {
+.sidepagestyle {
     margin: auto;
     padding-top: 152px;
     display: block;
@@ -277,10 +277,10 @@ and in turn it activates modal_content*/
     justify-items: center;
     row-gap: 80px;
 }
-.aboutme img {
+.sidepagestyle img {
     width: 600px;
 }
-.aboutme h1 {
+.sidepagestyle h1 {
     font-family: logo;
 }
 
