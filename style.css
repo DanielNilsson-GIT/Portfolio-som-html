@@ -290,3 +290,19 @@ and in turn it activates modal_content*/
 .workXP id {
     font-weight: bold;
 }
+
+.circlegrid {
+    grid-template-columns: 1fr 1fr auto 1fr 1fr;
+
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
+.circle {
+    grid-column: 3;
+    width: 45px;
+    height: 45px;
+    border-radius: 100%;
+    background-color: black;
+}

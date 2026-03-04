@@ -1,0 +1,53 @@
+{
+    "workxp": [
+        {
+            "title": "Ringhals nuclear powerplant",
+            "description": [
+                "I started my journey in the technical field of nuclear power.",
+                "I worked as a process operator, which means that I was overseeing the process as a whole.",
+                "With the control room as my base, I performed tests and operational work out in the station, thus making sure that everything ran smoothly and safely."
+            ],
+            "yearStart": 2014,
+            "yearEnd": 2022
+        },
+        {
+            "title": "UX-designer, education",
+            "description": [
+                "As a process operator, I always felt something was missing for me.",
+                "I wanted to do something more creative in my career.",
+                "I finally found something called UX-design and it clicked for me.",
+                "This is what I want to do.",
+                "As a student in the field, I've learned to provide business value by researching the needs of stakeholders and users alike, then performing an iterative design-process as a means for finding a solution that works.",
+                "The education was shaped as a \"yrkes-utbildning\" which focuses heavily on making me as a student, ready for work on the very day of graduation.",
+                "As a part of this, I got to do projects with real companies along the way - solving real issues.",
+                "Read more in my portfolio"
+            ],
+            "yearStart": 2022,
+            "yearEnd": 2024
+        },
+        {
+            "title": ".NET developer, education (Current)",
+            "description": [
+                "Taking things to the next level, I wanted to also be able to build the things I design.",
+                " This led me to enroll in a new \"YH-education,\" namely .NET developer, which will result in a fullstack qualification.",
+                "The main language is C# (backend), moving on to SQL for database management and HTML/JS with React for frontend.",
+                "I will also be learning about API management and creation.",
+                "Combining these new skills with UX will increase my knowledge of what's technically feasible and give me a greater understanding of digital products as a whole.",
+                "See some of my projects so far on my GitHublink"
+            ],
+            "yearStart": 2025,
+            "yearEnd": 2027
+        },
+        {
+            "title": "UX-designer, Vagabond Shoemakers",
+            "description": [
+                "As of March 2026, I will finally begin my professional career as a UX designer at Vagabond Shoemakers!",
+                "I will be the only one in my field, which gives me a great deal of freedom but also responsibility.",
+                "I will do this side-by-side with my .NET education, thus being able to put the things I learn into practice.",
+                "Exciting things to come!"
+            ],
+            "yearStart": 2026,
+            "yearEnd": 9999
+        }
+    ]
+}
