@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Document</title>
         <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
     </head>
     <body>
         <header>
@@ -22,7 +23,7 @@
                     <h2>Kaleidografen</h2>
                 </div>
                 <div id="contactbuttonpos">
-                    <button id="contactbutton">Contact me</button>
+                    <button id="contactbutton">Contact me</button><!--must be link in order to work with mailto:-->
                 </div>
             </nav>
             <div class="welcommessage">
@@ -56,17 +57,38 @@
                 <h3>Portfolio</h3>
                 <img src="/images/arrow_drop_down.svg" alt="" />
             </div>
-            <section class="casescarousel">
+            <section id="carousel" class="casescarousel">
                 <div class="carouselcontent">
                     <div class="casecard">
-                        <img src="images\mindoktor.svg" alt="case1" />
+                         <a href="#modalhealthcase"><img src="images\mindoktor.svg" alt="case1" /></a>
+            <div id="modalhealthcase" class="modal">
+                <div class="modal_content">
+                    <h2>Digital healthcare</h2>
+                <p>This project was about Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                    Minima fugiat ratione enim qui laborum possimus unde sunt consequuntur amet. 
+                    Dolorum cumque voluptatum impedit vero quibusdam assumenda nemo nihil sapiente maxime.</p>
+                <a href="/healthcareportfolio.html">Read more</a>
+                    <a href="#carousel">Close</a>
+
+                </div>
+            </div>
                         <p>
                             How using servicedesign principles led to designing
                             a vaccination-wizard
                         </p>
                     </div>
                     <div class="casecard">
-                        <img src="images\skf.svg" alt="case2" />
+                        <a href="#modalaichat"><img src="images\skf.svg" alt="case2" /></a>
+            <div id="modalaichat" class="modal">
+                <div class="modal_content">
+                    <h2>AI-chatbot</h2>
+                <p>This project was about Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                    Minima fugiat ratione enim qui laborum possimus unde sunt consequuntur amet. 
+                    Dolorum cumque voluptatum impedit vero quibusdam assumenda nemo nihil sapiente maxime.</p>
+                <a href="/skfportfoliopage.html">Read more</a>
+                    <a href="#carousel">Close</a>
+                </div>
+            </div>
                         <p>
                             This project was about finding out the limitations
                             and possibilities of an AI-chatbot in an
@@ -74,7 +96,18 @@
                         </p>
                     </div>
                     <div class="casecard">
-                        <img src="images\nest.svg" alt="case3" />
+                        <a href="#modalnest"><img src="images\nest.svg" alt="case3" /></a>
+            <div id="modalnest" class="modal">
+                <div class="modal_content">
+                    <h2>Nest</h2>
+                <p>This project was about Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+                    Minima fugiat ratione enim qui laborum possimus unde sunt consequuntur amet. 
+                    Dolorum cumque voluptatum impedit vero quibusdam assumenda nemo nihil sapiente maxime.</p>
+               <a href="/nestportfoliopage.html">Read more</a>
+                    <a href="#carousel">Close</a>
+                </div>
+            </div>
+                        
                         <p>UI-focused design and hand-off</p>
                     </div>
                 </div>
@@ -94,6 +127,7 @@
                     <p>workprogressdescription</p>
                 </div>
             </section>
+            
         </main>
         <footer>
             <div class="footertop">
@@ -130,8 +164,8 @@
             </article>
             <article class="footericonsection">
             <div class="test">
-                    <img src="/images/LinkedIn - Original.svg" alt="linkedinlink" />
-                    <img src="/images/Github - Original.svg" alt="githublink" />
+                <a href="https://www.linkedin.com/in/daniel-nilsson-44b86b236/"><img src="/images/LinkedIn - Original.svg" alt="linkedinlink" /></a>
+                 <a href="https://github.com/DanielNilsson-GIT"><img src="/images/Github - Original.svg" alt="githublink" /></a>   
             </div>
             <div class="texttest">
                 <p>

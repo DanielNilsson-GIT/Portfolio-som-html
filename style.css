@@ -96,11 +96,6 @@ article {
 }
 #contactbutton:hover {
     color: yellowgreen;
-    -webkit-transition: 1s;
-    -moz-transition: 1s;
-    -ms-transition: 1s;
-    -o-transition: 1s;
-    -webkit-animation: alternate;
 }
 
 .navbar #logo {
@@ -230,8 +225,51 @@ footer id {
     margin: 12px;
     font-size: 12px;
 }
+/*This works by having a "class in a class" so when modal activates, it sets the position and background
+and in turn it activates modal_content*/
+.modal {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.858);
+    transition: all 0.4s;
+}
+/* acivivate modal*/
+.modal:target {
+    visibility: visible;
+    opacity: 1;
+}
+.modal_content {
+    background-color: rgb(237, 237, 237);
+    max-width: 400px;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
+}
+.modal_content a {
+    background-color: #202020;
+    color: #74ffc3;
+    padding: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
+}
 
-.aboutme {
+/* Here "about me" starts*/
+.sidepagestyle {
     margin: auto;
     padding-top: 152px;
     display: block;
@@ -239,10 +277,10 @@ footer id {
     justify-items: center;
     row-gap: 80px;
 }
-.aboutme img {
+.sidepagestyle img {
     width: 600px;
 }
-.aboutme h1 {
+.sidepagestyle h1 {
     font-family: logo;
 }
 
@@ -251,4 +289,20 @@ footer id {
 }
 .workXP id {
     font-weight: bold;
+}
+
+.circlegrid {
+    grid-template-columns: 1fr 1fr auto 1fr 1fr;
+
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
+.circle {
+    grid-column: 3;
+    width: 45px;
+    height: 45px;
+    border-radius: 100%;
+    background-color: black;
 }
