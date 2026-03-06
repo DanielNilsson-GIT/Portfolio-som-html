@@ -306,3 +306,8 @@ and in turn it activates modal_content*/
     border-radius: 100%;
     background-color: black;
 }
+
+#secret_click {
+    width: 100px;
+    height: 100px;
+}
