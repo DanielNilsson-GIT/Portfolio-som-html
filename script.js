@@ -65,21 +65,21 @@ if (clicksurface) {
         let heropic = document.querySelector(".introduction");
         if (!clicked) {
             if (clickcounter === 5) {
-                heropic.style.backgroundImage = "url('/images/bwpaj.png')";
+                heropic.style.backgroundImage = "url('images/bwpaj.png')";
                 clickcounter = 0;
                 clicked = true;
                 return;
             }
-            heropic.style.backgroundImage = "url('/images/bgbw.svg')";
+            heropic.style.backgroundImage = "url('images/bgbw.svg')";
             clicked = true;
         } else {
             if (clickcounter === 5) {
-                heropic.style.backgroundImage = "url('/images/färgpaj.png')";
+                heropic.style.backgroundImage = "url('images/färgpaj.png')";
                 clickcounter = 0;
                 clicked = false;
                 return;
             }
-            heropic.style.backgroundImage = "url('/images/bakgrund-intro.svg')";
+            heropic.style.backgroundImage = "url('images/bakgrund-intro.svg')";
             clicked = false;
         }
     });
